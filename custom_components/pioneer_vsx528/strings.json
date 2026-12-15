@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pioneer VSX-528 verbinden",
+        "description": "IP-Adresse und TCP-Port des Receivers eingeben. YTuner-Dateipfad ist optional.",
+        "data": {
+          "name": "Name",
+          "host": "IP-Adresse / Host",
+          "port": "TCP-Port",
+          "stations_ini": "YTuner stations.ini (lokaler Pfad)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Keine TCP-Verbindung zum Receiver möglich."
+    },
+    "abort": {
+      "already_configured": "Dieser Receiver ist bereits eingerichtet.",
+      "single_instance_allowed": "Es ist bereits ein Pioneer VSX-528 eingerichtet."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+menu:
+  name: NET RADIO menu
+  description: Navigate the current Pioneer NET RADIO menu.
+  fields:
+    action:
+      name: Action
+      description: Navigation action.
+      required: true
+      example: refresh
+      selector:
+        select:
+          options:
+            - refresh
+            - back
+            - select
+            - next
+            - previous
+    index:
+      name: Item index
+      description: Absolute item number, required for select.
+      example: 2
+      selector:
+        number:
+          min: 1
+          max: 99999
+          mode: box
+sound_group:
+  name: Cycle listening mode
+  description: Cycle to the next listening mode in a group.
+  fields:
+    mode:
+      name: Mode group
+      required: true
+      selector:
+        select:
+          options:
+            - Auto / Direct
+            - ALC / Standard
+            - Advanced Surround
+
+add_favorite:
+  name: Add current station to YTuner favorites
+  description: Store the current station in the configured local stations.ini.
+  fields:
+    genre:
+      name: Genre
+      required: true
+      selector:
+        text:
+    url:
+      name: Stream URL (optional)
+      selector:
+        text:
