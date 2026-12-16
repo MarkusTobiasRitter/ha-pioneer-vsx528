@@ -1,7 +1,7 @@
 {
   "domain": "pioneer_vsx528",
   "name": "Pioneer VSX-528",
-  "version": "0.2.0b1",
+  "version": "1.0.1",
   "documentation": "https://github.com/MarkusTobiasRitter/ha-pioneer-vsx528",
   "issue_tracker": "https://github.com/MarkusTobiasRitter/ha-pioneer-vsx528/issues",
   "codeowners": [],
